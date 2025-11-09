@@ -1,0 +1,21 @@
+name: FenixSetFilter
+main: me.fenix.Main
+version: 1.0
+api-version: 1.21
+author: Fenix__
+description: Плагин для фильтрации выпадения предметов с мобов.
+
+commands:
+  setfilter:
+    description: Добавить или удалить предмет из фильтра
+    usage: /setfilter <название_предмета>
+    permission: setfilter.use
+
+permissions:
+  setfilter.use:
+    description: Разрешает использовать /setfilter
+    default: op
+
+  setfilter.reload:
+    description: Разрешает перезагружать плагин
+    default: op

@@ -1,0 +1,81 @@
+# После Items:
+# Пишешь пример
+# семена_пшеницы обезательео с маленькой буквы и без пробелов
+
+items:
+  гнилая_плоть:
+    material: ROTTEN_FLESH
+    display: "Гнилая_плоть"
+  кость:
+    material: BONE
+    display: "Кость"
+  стрела:
+    material: ARROW
+    display: "Стрела"
+  паучий_глаз:
+    material: SPIDER_EYE
+    display: "Паучий_глаз"
+  порох:
+    material: GUNPOWDER
+    display: "Порох"
+  нить:
+    material: STRING
+    display: "Нить"
+  железный_слиток:
+    material: IRON_INGOT
+    display: "Железный_слиток"
+  золотой_слиток:
+    material: GOLD_INGOT
+    display: "Золотой_слиток"
+  изумруд:
+    material: EMERALD
+    display: "Изумруд"
+  алмаз:
+    material: DIAMOND
+    display: "Алмаз"
+  уголь:
+    material: COAL
+    display: "Уголь"
+  слизь:
+    material: SLIME_BALL
+    display: "Слизь"
+  перо:
+    material: FEATHER
+    display: "Перо"
+  снежок:
+    material: SNOWBALL
+    display: "Снежок"
+  зелье:
+    material: POTION
+    display: "Зелье"
+  ведро:
+    material: BUCKET
+    display: "Ведро"
+  трезубец:
+    material: TRIDENT
+    display: "Трезубец"
+  морковь:
+    material: CARROT
+    display: "Морковь"
+  картошка:
+    material: POTATO
+    display: "Картошка"
+  пшеница:
+    material: WHEAT
+    display: "Пшеница"
+  семена:
+    material: WHEAT_SEEDS
+    display: "Семена"
+  свекла:
+    material: BEETROOT
+    display: "Свекла"
+  огненный_порошок:
+    material: BLAZE_POWDER
+    display: "Огненный_порошок"
+  золотое_яблоко:
+    material: GOLDEN_APPLE
+    display: "Золотое_яблоко"
+  бутылка_опыта:
+    material: EXPERIENCE_BOTTLE
+    display: "Бутылка_опыта"
+
